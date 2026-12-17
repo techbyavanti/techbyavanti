@@ -7,8 +7,8 @@ Senior Software Engineer with 9+ years of experience in backend systems, search,
   <a href="mailto:patilavanti16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-- 🔭 I build search and recommendation systems from the storage layer up to the ranking, and I measure each change against a baseline.
-- 💞️ Open to new search and backend engineering roles.
+- 🔭 Currently showcasing my skills in recommendation and search systems — Netflix CLIP-based personalization demo, Latest recommendation engines, and ML based Search strategies 
+- 💞️ Open to collaborating on new career opportunities
 - ⚡ I have led hackathons, founded a women-in-tech organization, and scaled systems that handle millions of trades and search requests.
 
 ---
